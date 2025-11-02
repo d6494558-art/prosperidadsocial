@@ -1,0 +1,1263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Postulaciones - Prosperidad Social</title>
+    <style>
+        :root {
+            --fa-font-solid: normal 900 1em/1 "Font Awesome 6 Solid";
+            --fa-font-regular: normal 400 1em/1 "Font Awesome 6 Regular";
+            --fa-font-light: normal 300 1em/1 "Font Awesome 6 Light";
+            --fa-font-thin: normal 100 1em/1 "Font Awesome 6 Thin";
+            --fa-font-duotone: normal 900 1em/1 "Font Awesome 6 Duotone";
+            --fa-font-sharp-solid: normal 900 1em/1 "Font Awesome 6 Sharp";
+            --fa-font-sharp-regular: normal 400 1em/1 "Font Awesome 6 Sharp";
+            --fa-font-brands: normal 400 1em/1 "Font Awesome 6 Brands";
+            --bs-blue: #0d6efd;
+            --bs-indigo: #6610f2;
+            --bs-purple: #6f42c1;
+            --bs-pink: #d63384;
+            --bs-red: #dc3545;
+            --bs-orange: #fd7e14;
+            --bs-yellow: #ffc107;
+            --bs-green: #198754;
+            --bs-teal: #1abc9c;
+            --bs-cyan: #0dcaf0;
+            --bs-black: #000;
+            --bs-white: #fff;
+            --bs-gray: #6c757d;
+            --bs-gray-dark: #343a40;
+            --bs-gray-100: #f8f9fa;
+            --bs-gray-200: #e9ecef;
+            --bs-gray-300: #dee2e6;
+            --bs-gray-400: #ced4da;
+            --bs-gray-500: #adb5bd;
+            --bs-gray-600: #6c757d;
+            --bs-gray-700: #495057;
+            --bs-gray-800: #343a40;
+            --bs-gray-900: #212529;
+            --bs-primary: #1abc9c;
+            --bs-secondary: #2c3e50;
+            --bs-success: #198754;
+            --bs-info: #0dcaf0;
+            --bs-warning: #ffcc00;
+            --bs-danger: #dc3545;
+            --bs-light: #f8f9fa;
+            --bs-dark: #212529;
+            --bs-primary-rgb: 26, 188, 156;
+            --bs-secondary-rgb: 44, 62, 80;
+            --bs-success-rgb: 25, 135, 84;
+            --bs-info-rgb: 13, 202, 240;
+            --bs-warning-rgb: 255, 193, 7;
+            --bs-danger-rgb: 220, 53, 69;
+            --bs-light-rgb: 248, 249, 250;
+            --bs-dark-rgb: 33, 37, 41;
+            --bs-white-rgb: 255, 255, 255;
+            --bs-black-rgb: 0, 0, 0;
+            --bs-body-color-rgb: 33, 37, 41;
+            --bs-body-bg-rgb: 255, 255, 255;
+            --bs-font-sans-serif: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+            --bs-font-monospace: SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+            --bs-gradient: linear-gradient(180deg, rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0));
+            --bs-body-font-family: var(--bs-font-sans-serif);
+            --bs-body-font-size: 1rem;
+            --bs-body-font-weight: 400;
+            --bs-body-line-height: 1.5;
+            --bs-body-color: #212529;
+            --bs-body-bg: #fff;
+            --bs-border-width: 0.125rem;
+            --bs-border-style: solid;
+            --bs-border-color: #dee2e6;
+            --bs-border-color-translucent: rgba(0, 0, 0, 0.175);
+            --bs-border-radius: 0.5rem;
+            --bs-border-radius-sm: 0.25rem;
+            --bs-border-radius-lg: 0.75rem;
+            --bs-border-radius-xl: 1rem;
+            --bs-border-radius-2xl: 2rem;
+            --bs-border-radius-pill: 50rem;
+            --bs-link-color: #1abc9c;
+            --bs-link-hover-color: #15967d;
+            --bs-code-color: #d63384;
+            --bs-highlight-bg: #fff3cd;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: var(--bs-body-font-family);
+            font-size: var(--bs-body-font-size);
+            font-weight: var(--bs-body-font-weight);
+            line-height: var(--bs-body-line-height);
+            -webkit-text-size-adjust: 100%;
+            -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+        }
+
+        body {
+            background-color: var(--bs-body-bg);
+            color: var(--bs-body-color);
+            text-align: center;
+            padding-top: 0.5rem;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        .header {
+            background-color: rgba(var(--bs-light-rgb), 1);
+            padding: 1rem 0;
+            margin-bottom: 0;
+        }
+
+        .logo-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 1rem 0;
+        }
+
+        .logo {
+            max-width: 200px;
+            height: auto;
+        }
+
+        .form-section {
+            background-color: #FFEB3B;
+            padding: 3rem 1rem;
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .form-container {
+            background-color: white;
+            border-radius: 1rem;
+            padding: 2rem;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            max-width: 600px;
+            width: 100%;
+        }
+
+        .form-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--bs-primary);
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+
+        .form-step {
+            display: none;
+        }
+
+        .form-step.active {
+            display: block;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+            text-align: left;
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--bs-secondary);
+        }
+
+        .form-input, .form-select {
+            width: 100%;
+            padding: 0.75rem;
+            border: 2px solid #dee2e6;
+            border-radius: 0.5rem;
+            font-size: 1rem;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-input:focus, .form-select:focus {
+            outline: none;
+            border-color: var(--bs-primary);
+        }
+
+        .optional-text {
+            font-size: 0.875rem;
+            color: var(--bs-gray);
+            font-style: italic;
+        }
+
+        .required-field::after {
+            content: " *";
+            color: var(--bs-danger);
+        }
+
+        .btn-form {
+            display: inline-block;
+            padding: 0.75rem 2rem;
+            background-color: var(--bs-primary);
+            color: white;
+            border: none;
+            border-radius: 0.5rem;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            margin-top: 1rem;
+        }
+
+        .btn-form:hover {
+            background-color: #15967d;
+            transform: translateY(-2px);
+        }
+
+        .btn-form:disabled {
+            background-color: var(--bs-gray);
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .btn-secondary {
+            background-color: var(--bs-secondary);
+        }
+
+        .btn-secondary:hover {
+            background-color: #1a252f;
+        }
+
+        .progress-bar {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 2rem;
+            position: relative;
+        }
+
+        .progress-bar::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background-color: #dee2e6;
+            transform: translateY(-50%);
+            z-index: 1;
+        }
+
+        .progress-step {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            background-color: #dee2e6;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            z-index: 2;
+            font-weight: 600;
+            color: var(--bs-gray);
+        }
+
+        .progress-step.active {
+            background-color: var(--bs-primary);
+            color: white;
+        }
+
+        .progress-step.completed {
+            background-color: var(--bs-success);
+            color: white;
+        }
+
+        .footer {
+            background-color: #2c3e50;
+            color: #fff;
+            padding-top: 2rem;
+            text-align: center;
+        }
+
+        .divider-custom {
+            margin: 1.25rem 0 1.5rem;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .divider-custom-line {
+            width: 100%;
+            max-width: 7rem;
+            height: 0.25rem;
+            background-color: #fff;
+            border-radius: 1rem;
+        }
+
+        .divider-custom-line:first-child {
+            margin-right: 1rem;
+        }
+
+        .divider-custom-line:last-child {
+            margin-left: 1rem;
+        }
+
+        .divider-custom svg {
+            color: #fff;
+        }
+
+        .footer .row {
+            display: flex;
+            flex-wrap: wrap;
+            margin: 0 -15px;
+        }
+
+        .footer .col-lg-4 {
+            flex: 0 0 33.333333%;
+            max-width: 33.333333%;
+            padding: 0 15px;
+            margin-bottom: 2rem;
+        }
+
+        .footer h4 {
+            font-size: 1.25rem;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+        }
+
+        .footer p.lead {
+            font-size: 1.1rem;
+            margin-bottom: 0;
+        }
+
+        .btn-social {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 3rem;
+            height: 3rem;
+            border-radius: 50%;
+            border: 2px solid #fff;
+            color: #fff;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .btn-social:hover {
+            background-color: #fff;
+            color: #2c3e50;
+        }
+
+        .btn-social svg {
+            width: 1.25rem;
+            height: 1.25rem;
+        }
+
+        .footer a {
+            color: var(--bs-primary);
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+        .document-upload {
+            margin-top: 1rem;
+            padding: 1rem;
+            border: 2px dashed #dee2e6;
+            border-radius: 0.5rem;
+            background-color: #f8f9fa;
+        }
+
+        .document-upload h4 {
+            margin-bottom: 1rem;
+            color: var(--bs-secondary);
+        }
+
+        .upload-area {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 1.5rem;
+            border: 2px dashed var(--bs-primary);
+            border-radius: 0.5rem;
+            background-color: rgba(26, 188, 156, 0.05);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .upload-area:hover {
+            background-color: rgba(26, 188, 156, 0.1);
+        }
+
+        .upload-area svg {
+            width: 3rem;
+            height: 3rem;
+            color: var(--bs-primary);
+            margin-bottom: 1rem;
+        }
+
+        .upload-text {
+            font-weight: 600;
+            color: var(--bs-primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .upload-hint {
+            font-size: 0.875rem;
+            color: var(--bs-gray);
+        }
+
+        .uploaded-file {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0.75rem;
+            margin-top: 1rem;
+            border: 1px solid #dee2e6;
+            border-radius: 0.5rem;
+            background-color: white;
+        }
+
+        .file-info {
+            display: flex;
+            align-items: center;
+        }
+
+        .file-icon {
+            width: 2rem;
+            height: 2rem;
+            margin-right: 0.75rem;
+            color: var(--bs-primary);
+        }
+
+        .file-name {
+            font-weight: 600;
+        }
+
+        .remove-file {
+            background: none;
+            border: none;
+            color: var(--bs-danger);
+            cursor: pointer;
+            font-size: 1.25rem;
+        }
+
+        .question-container {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .question-text {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            color: var(--bs-secondary);
+        }
+
+        .answer-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+        }
+
+        .answer-btn {
+            padding: 0.75rem 2rem;
+            border: 2px solid var(--bs-primary);
+            border-radius: 0.5rem;
+            background-color: white;
+            color: var(--bs-primary);
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .answer-btn:hover {
+            background-color: var(--bs-primary);
+            color: white;
+        }
+
+        .answer-btn.selected {
+            background-color: var(--bs-primary);
+            color: white;
+        }
+
+        .education-level {
+            margin-bottom: 1.5rem;
+            padding: 1rem;
+            border: 1px solid #dee2e6;
+            border-radius: 0.5rem;
+        }
+
+        .education-question {
+            font-weight: 600;
+            margin-bottom: 0.75rem;
+            color: var(--bs-secondary);
+        }
+
+        .education-details {
+            margin-top: 1rem;
+            display: none;
+        }
+
+        .education-details.active {
+            display: block;
+        }
+
+        /* Estilos para la sección de cédula */
+        .cedula-upload {
+            margin-top: 1rem;
+            padding: 1rem;
+            border: 2px dashed #dee2e6;
+            border-radius: 0.5rem;
+            background-color: #f8f9fa;
+        }
+        
+        .cedula-upload h4 {
+            margin-bottom: 1rem;
+            color: var(--bs-secondary);
+        }
+        
+        .photo-instructions {
+            background-color: #e9f7fe;
+            border-left: 4px solid var(--bs-info);
+            padding: 1rem;
+            margin-bottom: 1.5rem;
+            text-align: left;
+            border-radius: 0 0.5rem 0.5rem 0;
+        }
+        
+        .photo-instructions h5 {
+            color: var(--bs-info);
+            margin-bottom: 0.5rem;
+        }
+        
+        .photo-instructions ul {
+            margin-bottom: 0;
+            padding-left: 1.5rem;
+        }
+        
+        .photo-instructions li {
+            margin-bottom: 0.5rem;
+        }
+        
+        .photo-options {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .photo-option {
+            flex: 1;
+            text-align: center;
+        }
+        
+        .photo-preview {
+            width: 100%;
+            max-width: 200px;
+            height: 150px;
+            border: 2px dashed #dee2e6;
+            border-radius: 0.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 0.5rem;
+            overflow: hidden;
+            background-color: #f8f9fa;
+        }
+        
+        .photo-preview img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+        }
+        
+        .camera-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            padding: 0.5rem 1rem;
+            background-color: var(--bs-primary);
+            color: white;
+            border: none;
+            border-radius: 0.5rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .camera-btn:hover {
+            background-color: #15967d;
+        }
+        
+        .camera-btn svg {
+            width: 1rem;
+            height: 1rem;
+        }
+
+        /* Estilos para la sección de transferencia */
+        .transfer-options {
+            margin-top: 1rem;
+        }
+
+        .transfer-details {
+            margin-top: 1rem;
+            display: none;
+        }
+
+        .transfer-details.active {
+            display: block;
+        }
+
+        /* Estilos para la sección final */
+        .final-message {
+            background-color: #f8f9fa;
+            border-radius: 0.5rem;
+            padding: 2rem;
+            margin-top: 2rem;
+            text-align: center;
+            border-left: 4px solid var(--bs-primary);
+        }
+
+        .final-message h3 {
+            color: var(--bs-secondary);
+            margin-bottom: 1.5rem;
+            font-size: 1.5rem;
+        }
+
+        .final-message p {
+            margin-bottom: 1rem;
+            line-height: 1.6;
+            color: var(--bs-gray-700);
+        }
+
+        .final-message .highlight {
+            background-color: rgba(26, 188, 156, 0.1);
+            padding: 1rem;
+            border-radius: 0.5rem;
+            margin: 1.5rem 0;
+            font-weight: 600;
+            color: var(--bs-primary);
+        }
+
+        .final-message .contact-link {
+            display: inline-block;
+            margin-top: 1rem;
+            color: var(--bs-primary);
+            font-weight: 600;
+            text-decoration: none;
+            border-bottom: 2px solid var(--bs-primary);
+            padding-bottom: 0.25rem;
+        }
+
+        .final-message .contact-link:hover {
+            color: #15967d;
+            border-color: #15967d;
+        }
+
+        /* Nuevos estilos para la sección final mejorada */
+        .message-box {
+            background-color: #fff;
+            border: 2px solid var(--bs-primary);
+            border-radius: 0.5rem;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            text-align: left;
+            position: relative;
+        }
+
+        .message-box p {
+            margin-bottom: 1rem;
+            color: var(--bs-gray-700);
+        }
+
+        .copy-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            padding: 0.5rem 1rem;
+            background-color: var(--bs-primary);
+            color: white;
+            border: none;
+            border-radius: 0.25rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 0.9rem;
+            margin-top: 0.5rem;
+        }
+
+        .copy-btn:hover {
+            background-color: #15967d;
+        }
+
+        .copy-btn.copied {
+            background-color: var(--bs-success);
+        }
+
+        .share-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            padding: 0.75rem 1.5rem;
+            background-color: var(--bs-warning);
+            color: var(--bs-dark);
+            border: none;
+            border-radius: 0.5rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: 600;
+            margin-top: 1rem;
+        }
+
+        .share-btn:hover {
+            background-color: #e6b800;
+        }
+
+        .share-btn svg {
+            width: 1rem;
+            height: 1rem;
+        }
+
+        .payment-info {
+            background-color: rgba(26, 188, 156, 0.1);
+            border-radius: 0.5rem;
+            padding: 1rem;
+            margin: 1.5rem 0;
+            text-align: left;
+        }
+
+        .payment-info h4 {
+            color: var(--bs-primary);
+            margin-bottom: 0.5rem;
+        }
+
+        @media (max-width: 768px) {
+            .form-container {
+                padding: 1.5rem;
+            }
+            
+            .form-title {
+                font-size: 1.75rem;
+            }
+            
+            .logo {
+                max-width: 150px;
+            }
+            
+            .footer .col-lg-4 {
+                flex: 0 0 100%;
+                max-width: 100%;
+            }
+            
+            .answer-buttons {
+                flex-direction: column;
+            }
+            
+            .photo-options {
+                flex-direction: column;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .form-title {
+                font-size: 1.5rem;
+            }
+            
+            .logo {
+                max-width: 120px;
+            }
+            
+            .btn-form {
+                padding: 0.625rem 1.5rem;
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo-container">
+                <img src="logo-2.png" alt="Prosperidad Social" class="logo">
+            </div>
+        </div>
+    </header>
+
+    <section class="form-section">
+        <div class="container">
+            <div class="form-container">
+                <h1 class="form-title">Formulario de Postulación</h1>
+                
+                <div class="progress-bar">
+                    <div class="progress-step active">1</div>
+                    <div class="progress-step">2</div>
+                    <div class="progress-step">3</div>
+                    <div class="progress-step">4</div>
+                    <div class="progress-step">5</div>
+                    <div class="progress-step">6</div>
+                    <div class="progress-step">7</div>
+                </div>
+
+                <form id="postulacionForm">
+                    <!-- Sección 1: Información Personal (Datos Básicos) -->
+                    <div class="form-step active" id="step1">
+                        <div class="form-group">
+                            <label class="form-label required-field" for="primerNombre">Primer Nombre</label>
+                            <input type="text" class="form-input" id="primerNombre" name="primerNombre" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="segundoNombre">Segundo Nombre</label>
+                            <input type="text" class="form-input" id="segundoNombre" name="segundoNombre">
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label required-field" for="primerApellido">Primer Apellido</label>
+                            <input type="text" class="form-input" id="primerApellido" name="primerApellido" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="segundoApellido">Segundo Apellido</label>
+                            <input type="text" class="form-input" id="segundoApellido" name="segundoApellido">
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="correo">Correo Electrónico</label>
+                            <input type="email" class="form-input" id="correo" name="correo">
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label required-field" for="celular">Número de Celular</label>
+                            <input type="tel" class="form-input" id="celular" name="celular" required>
+                        </div>
+
+                        <button type="button" class="btn-form" id="btnNext1">Continuar</button>
+                    </div>
+
+                    <!-- Sección 2: Tipo de Transferencia -->
+                    <div class="form-step" id="step2">
+                        <div class="form-group">
+                            <label class="form-label required-field" for="tipoTransferencia">De ser seleccionado para recibir el subsidio, seleccione el método mediante el cual desea recibir las transferencias de dinero.</label>
+                            <select class="form-select" id="tipoTransferencia" name="tipoTransferencia" required>
+                                <option value="">Seleccione una opción</option>
+                                <option value="nequi">Nequi</option>
+                                <option value="daviplata">DaviPlata</option>
+                                <option value="bancolombia">Bancolombia</option>
+                                <option value="otro">Otro</option>
+                            </select>
+                        </div>
+
+                        <!-- Detalles para Nequi, DaviPlata y Bancolombia -->
+                        <div class="transfer-details" id="detallesCuenta">
+                            <div class="form-group">
+                                <label class="form-label required-field" for="numeroCuenta">Número de cuenta</label>
+                                <input type="text" class="form-input" id="numeroCuenta" name="numeroCuenta">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label required-field" for="nombreTitular">Nombre completo del titular de la cuenta</label>
+                                <input type="text" class="form-input" id="nombreTitular" name="nombreTitular">
+                            </div>
+                        </div>
+
+                        <!-- Detalles para "Otro" -->
+                        <div class="transfer-details" id="detallesOtro">
+                            <div class="form-group">
+                                <label class="form-label required-field" for="entidadBancaria">Nombre de la entidad bancaria</label>
+                                <input type="text" class="form-input" id="entidadBancaria" name="entidadBancaria">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label required-field" for="numeroCuentaOtro">Número de cuenta</label>
+                                <input type="text" class="form-input" id="numeroCuentaOtro" name="numeroCuentaOtro">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label required-field" for="nombreTitularOtro">Nombre completo del titular de la cuenta</label>
+                                <input type="text" class="form-input" id="nombreTitularOtro" name="nombreTitularOtro">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <button type="button" class="btn-form btn-secondary" id="btnBack2">Atrás</button>
+                            <button type="button" class="btn-form" id="btnNext2">Continuar</button>
+                        </div>
+                    </div>
+
+                    <!-- Sección 3: Datos de Residencia -->
+                    <div class="form-step" id="step3">
+                        <div class="form-group">
+                            <label class="form-label required-field" for="departamento">Departamento</label>
+                            <select class="form-select" id="departamento" name="departamento" required>
+                                <option value="">Seleccione un departamento</option>
+                                <!-- Opciones de departamentos de Colombia -->
+                                <option value="amazonas">Amazonas</option>
+                                <option value="antioquia">Antioquia</option>
+                                <option value="arauca">Arauca</option>
+                                <option value="atlantico">Atlántico</option>
+                                <option value="bolivar">Bolívar</option>
+                                <option value="boyaca">Boyacá</option>
+                                <option value="caldas">Caldas</option>
+                                <option value="caqueta">Caquetá</option>
+                                <option value="casanare">Casanare</option>
+                                <option value="cauca">Cauca</option>
+                                <option value="cesar">Cesar</option>
+                                <option value="choco">Chocó</option>
+                                <option value="cordoba">Córdoba</option>
+                                <option value="cundinamarca">Cundinamarca</option>
+                                <option value="guainia">Guainía</option>
+                                <option value="guaviare">Guaviare</option>
+                                <option value="huila">Huila</option>
+                                <option value="guajira">La Guajira</option>
+                                <option value="magdalena">Magdalena</option>
+                                <option value="meta">Meta</option>
+                                <option value="nariño">Nariño</option>
+                                <option value="norte_santander">Norte de Santander</option>
+                                <option value="putumayo">Putumayo</option>
+                                <option value="quindio">Quindío</option>
+                                <option value="risaralda">Risaralda</option>
+                                <option value="san_andres">San Andrés y Providencia</option>
+                                <option value="santander">Santander</option>
+                                <option value="sucre">Sucre</option>
+                                <option value="tolima">Tolima</option>
+                                <option value="valle">Valle del Cauca</option>
+                                <option value="vaupes">Vaupés</option>
+                                <option value="vichada">Vichada</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label required-field" for="municipio">Municipio, Ciudad o Vereda</label>
+                            <input type="text" class="form-input" id="municipio" name="municipio" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label required-field" for="direccion">Dirección Completa</label>
+                            <input type="text" class="form-input" id="direccion" name="direccion" required>
+                        </div>
+
+                        <div class="form-group">
+                            <button type="button" class="btn-form btn-secondary" id="btnBack3">Atrás</button>
+                            <button type="button" class="btn-form" id="btnNext3">Continuar</button>
+                        </div>
+                    </div>
+
+                    <!-- Sección 4: Nivel de Escolaridad -->
+                    <div class="form-step" id="step4">
+                        <div class="education-level">
+                            <p class="education-question">¿Ha completado estudios de Primaria?</p>
+                            <div class="answer-buttons">
+                                <button type="button" class="answer-btn" data-level="primaria">Sí</button>
+                                <button type="button" class="answer-btn" data-level="primaria">No</button>
+                            </div>
+                            <div class="education-details" id="primaria-details">
+                                <div class="form-group">
+                                    <label class="form-label required-field" for="institucionPrimaria">Institución Educativa</label>
+                                    <input type="text" class="form-input" id="institucionPrimaria" name="institucionPrimaria">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="education-level">
+                            <p class="education-question">¿Ha completado estudios Secundarios?</p>
+                            <div class="answer-buttons">
+                                <button type="button" class="answer-btn" data-level="secundaria">Sí</button>
+                                <button type="button" class="answer-btn" data-level="secundaria">No</button>
+                            </div>
+                            <div class="education-details" id="secundaria-details">
+                                <div class="form-group">
+                                    <label class="form-label required-field" for="institucionSecundaria">Institución Educativa</label>
+                                    <input type="text" class="form-input" id="institucionSecundaria" name="institucionSecundaria">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="education-level">
+                            <p class="education-question">¿Ha completado una Carrera Técnica?</p>
+                            <div class="answer-buttons">
+                                <button type="button" class="answer-btn" data-level="tecnica">Sí</button>
+                                <button type="button" class="answer-btn" data-level="tecnica">No</button>
+                            </div>
+                            <div class="education-details" id="tecnica-details">
+                                <div class="form-group">
+                                    <label class="form-label required-field" for="institucionTecnica">Institución Educativa</label>
+                                    <input type="text" class="form-input" id="institucionTecnica" name="institucionTecnica">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="education-level">
+                            <p class="education-question">¿Ha completado una Carrera Tecnológica?</p>
+                            <div class="answer-buttons">
+                                <button type="button" class="answer-btn" data-level="tecnologica">Sí</button>
+                                <button type="button" class="answer-btn" data-level="tecnologica">No</button>
+                            </div>
+                            <div class="education-details" id="tecnologica-details">
+                                <div class="form-group">
+                                    <label class="form-label required-field" for="institucionTecnologica">Institución Educativa</label>
+                                    <input type="text" class="form-input" id="institucionTecnologica" name="institucionTecnologica">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="education-level">
+                            <p class="education-question">¿Ha completado una Carrera Universitaria?</p>
+                            <div class="answer-buttons">
+                                <button type="button" class="answer-btn" data-level="universitaria">Sí</button>
+                                <button type="button" class="answer-btn" data-level="universitaria">No</button>
+                            </div>
+                            <div class="education-details" id="universitaria-details">
+                                <div class="form-group">
+                                    <label class="form-label required-field" for="institucionUniversitaria">Institución Educativa</label>
+                                    <input type="text" class="form-input" id="institucionUniversitaria" name="institucionUniversitaria">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <button type="button" class="btn-form btn-secondary" id="btnBack4">Atrás</button>
+                            <button type="button" class="btn-form" id="btnNext4">Continuar</button>
+                        </div>
+                    </div>
+
+                    <!-- Sección 5: Información de Documentación -->
+                    <div class="form-step" id="step5">
+                        <div class="form-group">
+                            <label class="form-label required-field" for="cedula">Número de Cédula</label>
+                            <input type="text" class="form-input" id="cedula" name="cedula" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label required-field" for="fechaNacimiento">Fecha de Nacimiento</label>
+                            <input type="date" class="form-input" id="fechaNacimiento" name="fechaNacimiento" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label required-field" for="lugarNacimiento">Lugar de Nacimiento</label>
+                            <input type="text" class="form-input" id="lugarNacimiento" name="lugarNacimiento" placeholder="Departamento / Municipio / Ciudad o Corregimiento" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label required-field" for="fechaExpedicion">Fecha de Expedición de la Cédula</label>
+                            <input type="date" class="form-input" id="fechaExpedicion" name="fechaExpedicion" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label required-field" for="lugarExpedicion">Lugar de Expedición de la Cédula</label>
+                            <input type="text" class="form-input" id="lugarExpedicion" name="lugarExpedicion" placeholder="Departamento / Municipio / Ciudad o Corregimiento" required>
+                        </div>
+
+                        <div class="form-group">
+                            <button type="button" class="btn-form btn-secondary" id="btnBack5">Atrás</button>
+                            <button type="button" class="btn-form" id="btnNext5">Continuar</button>
+                        </div>
+                    </div>
+
+                    <!-- Sección 6: Sustentación de Estudios -->
+                    <div class="form-step" id="step6">
+                        <div class="question-container">
+                            <p class="question-text">¿Posee documentación que sustente sus estudios académicos?</p>
+                            <div class="answer-buttons">
+                                <button type="button" class="answer-btn" id="btnSi">Sí</button>
+                                <button type="button" class="answer-btn" id="btnNo">No</button>
+                            </div>
+                        </div>
+
+                        <!-- Documentos de estudios (se muestra cuando selecciona "Sí") -->
+                        <div id="documentosContainer" style="display: none;">
+                            <div class="document-upload">
+                                <h4>Documentos de Validación de Estudios</h4>
+                                <p>Por favor, suba los documentos que validen cada uno de los niveles de estudio que haya seleccionado.</p>
+                                
+                                <div class="upload-area" id="uploadArea">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-cloud-upload" viewBox="0 0 16 16">
+                                        <path fill-rule="evenodd" d="M4.406 1.342A5.53 5.53 0 0 1 8 0c2.69 0 4.923 2 5.166 4.579C14.758 4.804 16 6.137 16 7.773 16 9.569 14.502 11 12.687 11H10a.5.5 0 0 1 0-1h2.688C13.979 10 15 8.988 15 7.773c0-1.216-1.02-2.228-2.313-2.228h-.5v-.5C12.188 2.825 10.328 1 8 1a4.53 4.53 0 0 0-2.941 1.1c-.757.652-1.153 1.438-1.153 2.055v.448l-.445.049C2.064 4.805 1 5.952 1 7.318 1 8.785 2.23 10 3.781 10H6a.5.5 0 0 1 0 1H3.781C1.708 11 0 9.366 0 7.318c0-1.763 1.266-3.223 2.942-3.593.143-.863.698-1.723 1.464-2.383z"/>
+                                        <path fill-rule="evenodd" d="M7.646 4.146a.5.5 0 0 1 .708 0l3 3a.5.5 0 0 1-.708.708L8.5 5.707V14.5a.5.5 0 0 1-1 0V5.707L5.354 7.854a.5.5 0 1 1-.708-.708l3-3z"/>
+                                    </svg>
+                                    <p class="upload-text">Haga clic para subir documentos</p>
+                                    <p class="upload-hint">Formatos aceptados: PDF, JPG, PNG (Máx. 5MB)</p>
+                                </div>
+                                
+                                <input type="file" id="fileInput" style="display: none;" accept=".pdf,.jpg,.jpeg,.png">
+                                
+                                <div id="uploadedFiles"></div>
+                            </div>
+                        </div>
+
+                        <!-- Fotos de cédula (se muestra siempre, tanto para "Sí" como para "No") -->
+                        <div id="cedulaContainer" class="cedula-upload">
+                            <h4>Documentación de Identificación</h4>
+                            <p>Por favor, tome fotografías de su cédula de ciudadanía.</p>
+                            
+                            <div class="photo-instructions">
+                                <h5>Instrucciones para tomar las fotos:</h5>
+                                <ul>
+                                    <li>Busque un lugar bien iluminado, preferiblemente con luz natural</li>
+                                    <li>Evite reflejos y brillos en la cédula</li>
+                                    <li>No use flash de la cámara</li>
+                                    <li>Asegúrese de que toda la información sea legible</li>
+                                    <li>Coloque la cédula sobre una superficie plana y oscura</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="photo-options">
+                                <div class="photo-option">
+                                    <div class="photo-preview" id="frentePreview">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="currentColor" viewBox="0 0 16 16">
+                                            <path d="M6.002 5.5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0z"/>
+                                            <path d="M2.002 1a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V3a2 2 0 0 0-2-2h-12zm12 1a1 1 0 0 1 1 1v6.5l-3.777-1.947a.5.5 0 0 0-.577.093l-3.71 3.71-2.66-1.772a.5.5 0 0 0-.63.062L1.002 12V3a1 1 0 0 1 1-1h12z"/>
+                                        </svg>
+                                    </div>
+                                    <p>Frente de la cédula</p>
+                                    <button type="button" class="camera-btn" id="btnFrente">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                                            <path d="M15 12a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h1.172a3 3 0 0 0 2.12-.879l.83-.828A1 1 0 0 1 6.827 3h2.344a1 1 0 0 1 .707.293l.828.828A3 3 0 0 0 12.828 5H14a1 1 0 0 1 1 1v6zM2 4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-1.172a2 2 0 0 1-1.414-.586l-.828-.828A2 2 0 0 0 9.172 2H6.828a2 2 0 0 0-1.414.586l-.828.828A2 2 0 0 1 3.172 4H2z"/>
+                                            <path d="M8 11a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5zm0 1a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM3 6.5a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0z"/>
+                                        </svg>
+                                        Tomar foto
+                                    </button>
+                                    <input type="file" id="frenteInput" accept="image/*" capture="environment" style="display: none;">
+                                </div>
+                                
+                                <div class="photo-option">
+                                    <div class="photo-preview" id="reversoPreview">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="currentColor" viewBox="0 0 16 16">
+                                            <path d="M6.002 5.5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0z"/>
+                                            <path d="M2.002 1a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V3a2 2 0 0 0-2-2h-12zm12 1a1 1 0 0 1 1 1v6.5l-3.777-1.947a.5.5 0 0 0-.577.093l-3.71 3.71-2.66-1.772a.5.5 0 0 0-.63.062L1.002 12V3a1 1 0 0 1 1-1h12z"/>
+                                        </svg>
+                                    </div>
+                                    <p>Reverso de la cédula</p>
+                                    <button type="button" class="camera-btn" id="btnReverso">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                                            <path d="M15 12a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h1.172a3 3 0 0 0 2.12-.879l.83-.828A1 1 0 0 1 6.827 3h2.344a1 1 0 0 1 .707.293l.828.828A3 3 0 0 0 12.828 5H14a1 1 0 0 1 1 1v6zM2 4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-1.172a2 2 0 0 1-1.414-.586l-.828-.828A2 2 0 0 0 9.172 2H6.828a2 2 0 0 0-1.414.586l-.828.828A2 2 0 0 1 3.172 4H2z"/>
+                                            <path d="M8 11a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5zm0 1a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM3 6.5a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0z"/>
+                                        </svg>
+                                        Tomar foto
+                                    </button>
+                                    <input type="file" id="reversoInput" accept="image/*" capture="environment" style="display: none;">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <button type="button" class="btn-form btn-secondary" id="btnBack6">Atrás</button>
+                            <button type="button" class="btn-form" id="btnNext6">Continuar</button>
+                        </div>
+                    </div>
+
+                    <!-- Sección 7: Mensaje Final -->
+                    <div class="form-step" id="step7">
+                        <div class="final-message">
+                            <h3>¡Gracias por completar su postulación!</h3>
+                            
+                            <p>Tu postulación ha sido recibida exitosamente. Es importante que compartas el mensaje de abajo para que podamos comenzar con los pagos más rápidamente.</p>
+                            
+                            <div class="payment-info">
+                               
+                                <p>Nuestra meta es llegar a un millón de hogares colombianos o personas vulnerables para apoyarlos.</p>
+                                <h4>¿Cómo funciona?</h4>
+                                <p>Tan pronto como alcancemos el millón de usuarios registrados, iniciaremos el pago de las recompensas. El dinero se transferirá directamente a la cuenta bancaria que cada usuario tenga registrada en la plataforma.</p>
+                            </div>
+                            
+                            <div class="message-box">
+                                <p>¿Cumples con alguno de estos requisitos?</p>
+                                <p>Tener un puntaje SISBEN A o B.</p>
+                                <p>Ser estudiante mayor de 18 años.</p>
+                                <p>Pertenecer a un grupo vulnerable.</p>
+                                <p>¡Puedes postularte para recibir un bono de hasta $300.000 pesos!</p>
+                                <p>Si estás interesado, regístrate ahora haciendo clic en el enlace de abajo.</p>
+                                <button type="button" class="copy-btn" id="copyMessageBtn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                                        <path d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1h1a1 1 0 0 1 1 1V14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V3.5a1 1 0 0 1 1-1h1v-1z"/>
+                                        <path d="M9.5 1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h3zm-3-1A1.5 1.5 0 0 0 5 1.5v1A1.5 1.5 0 0 0 6.5 4h3A1.5 1.5 0 0 0 11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3z"/>
+                                    </svg>
+                                    Copiar mensaje
+                                </button>
+                            </div>
+                            
+                            <p>Comparte este mensaje en grupos con tus amigos, familiares, etc.</p>
+                            
+                            <button type="button" class="share-btn" id="shareMessageBtn">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                                    <path d="M13.5 1a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zM11 2.5a2.5 2.5 0 1 1 .603 1.628l-6.718 3.12a2.499 2.499 0 0 1 0 1.504l6.718 3.12a2.5 2.5 0 1 1-.488.876l-6.718-3.12a2.5 2.5 0 1 1 0-3.256l6.718-3.12A2.5 2.5 0 0 1 11 2.5zm-8.5 4a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm11 5.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z"/>
+                                </svg>
+                                Compartir este mensaje
+                            </button>
+                        </div>
+
+                        <div class="form-group">
+                            <button type="button" class="btn-form btn-secondary" id="btnBack7">Atrás</button>
+                            <button type="button" class="btn-form" id="btnFinalizar">Finalizar</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="divider-custom">
+            <div class="divider-custom-line"></div>
+            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="currentColor" class="bi bi-heart" viewBox="0 0 16 16">
+                <path d="m8 2.748-.717-.737C5.6.281 2.514.878 1.4 3.053c-.523 1.023-.641 2.5.314 4.385.920 1.815 2.834 3.989 6.286 6.357 3.452-2.368 5.365-4.542 6.286-6.357.955-1.886.838-3.362.314-4.385C13.486.878 10.4.28 8.717 2.01zM8 15C-7.333 4.868 3.279-3.04 7.824 1.143c.060.055.119.112.176.171a3.12 3.12 0 0 1 .176-.17C12.72-3.042 23.333 4.867 8 15"></path>
+            </svg>
+            <div class="divider-custom-line"></div>
+        </div>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-5">
+                    <h4 class="text-uppercase mb-5"></h4>
+                    <p class="lead mb-0">
+                        Prosperidad Social
+                        <br>
+                        Cra 7 # 32 - 42
+                    </p>
+                </div>
+                <div class="col-lg-4 mb-5">
+                    <h4 class="text-uppercase mb-5">Síguenos</h4>
+                    <a class="btn btn-social mx-1" href="https://www.facebook.com/Prosperidad.Social" target="_blank">
+                        <svg class="svg-inline--fa fa-facebook-f fa-fw" aria-hidden="true" focusable="false" data-prefix="fab" data-icon="facebook-f" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512">
+                            <path fill="currentColor" d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z"></path>
+                        </svg>
+                    </a>
+                    <a class="btn btn-social mx-1" href="https://www.instagram.com/prosperidadcol/" target="_blank">
+                        <svg class="svg-inline--fa fa-instagram fa-fw" aria-hidden="true" focusable="false" data-prefix="fab" data-icon="instagram" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                            <path fill="currentColor" d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"></path>
+                        </svg>
+                    </a>
+                    <a class="btn btn-social mx-1" href="https://twitter.com/ProsperidadCol" target="_blank">
+                        <svg class="svg-inline--fa fa-twitter fa-fw" aria-hidden="true" focusable="false" data-prefix="fab" data-icon="twitter" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+                            <path fill="currentColor" d="M459.37 151.716c.325 4.548.325 9.097.325 13.645 0 138.72-105.583 298.558-298.558 298.558-59.452 0-114.68-17.219-161.137-47.106 8.447.974 16.568 1.299 25.34 1.299 49.055 0 94.213-16.568 130.274-44.832-46.132-.975-84.792-31.188-98.112-72.772 6.498.974 12.995 1.624 19.818 1.624 9.421 0 18.843-1.3 27.614-3.573-48.081-9.747-84.143-51.98-84.143-102.985v-1.299c13.969 7.797 30.214 12.67 47.431 13.319-28.264-18.843-46.781-51.005-46.781-87.391 0-19.492 5.197-37.36 14.294-52.954 51.655 63.675 129.3 105.258 216.365 109.807-1.624-7.797-2.599-15.918-2.599-24.04 0-57.828 46.782-104.934 104.934-104.934 30.213 0 57.502 12.67 76.67 33.137 23.715-4.548 46.456-13.32 66.599-25.34-7.798 24.366-24.366 44.833-46.132 57.827 21.117-2.273 41.584-8.122 60.426-16.243-14.292 20.791-32.161 39.308-52.628 54.253z"></path>
+                        </svg>
+                    </a>
+                    <a class="btn btn-social mx-1" href="https://www.tiktok.com/@prosperidadcol" target="_blank">
+                        <svg class="svg-inline--fa fa-tiktok fa-fw" aria-hidden="true" focusable="false" data-prefix="fab" data-icon="tiktok" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                            <path fill="currentColor" d="M448,209.91a210.06,210.06,0,0,1-122.77-39.25V349.38A162.55,162.55,0,1,1,185,188.31V278.2a74.62,74.62,0,1,0,52.23,71.18V0l88,0a121.18,121.18,0,0,0,1.86,22.17h0A122.18,122.18,0,0,0,381,102.39a121.43,121.43,0,0,0,67,20.14Z"></path>
+                        </svg>
+                    </a>
+                    <a class="btn btn-social mx-1" href="https://www.youtube.com/c/ProsperidadSocial_Col" target="_blank">
+                        <svg class="svg-inline--fa fa-youtube fa-fw" aria-hidden="true" focusable="false" data-prefix="fab" data-icon="youtube" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512">
+                            <path fill="currentColor" d="M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z"></path>
+                        </svg>
+                    </a>
+                </div>
+                <div class="col-lg-4">
+                    <h4 class="text-uppercase mb-5">
+                        Consulta nuestros canales oficiales
+                    </h4>
+                    <p class="lead mb-0">
+                        <a target="_blank" href="">Prosperidad social</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+   
+    <script src="023.js" defer></script>
+</body>
+</html>
